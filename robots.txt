@@ -1,0 +1,14 @@
+# robots.txt for Daksh Foundation
+
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Disallow admin and private directories
+Disallow: /admin/
+Disallow: /private/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+
+# Sitemap location
+Sitemap: https://www.dakshfoundation.org/sitemap.xml
